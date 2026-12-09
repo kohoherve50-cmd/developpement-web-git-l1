@@ -1,4 +1,4 @@
-le dossier de travail: contient mes fichier en cours ,git add: prepare les changement que j ai  choisis , git commit : les enregistre dans l historique.
-git status :montre avant  git add ce qui n est pas prépareé, et aprés ce qui sera enregistré.
-un message claire permet de comprendre plus tard ce qui a été modifieé.
-git c est un outil de travail sur mon ordinateur pour gerer les versions GITHUB est qui heberge les depots en ligne.
+1.le dossier de travail: contient mes fichier en cours ,git add: prepare les changement que j ai  choisis , git commit : les enregistre dans l historique.
+2.git status :montre avant  git add ce qui n est pas prépareé, et aprés ce qui sera enregistré.
+3.un message claire permet de comprendre plus tard ce qui a été modifieé.
+4.git c est un outil de travail sur mon ordinateur pour gerer les versions GITHUB est qui heberge les depots en ligne.
